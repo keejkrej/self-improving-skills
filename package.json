@@ -1,0 +1,25 @@
+{
+  "name": "self-improving-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Observe skill usage and review missed skill opportunities in Pi",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "files": ["src"],
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./src/index.ts"]
+  },
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --test \"tests/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "1.8.0",
+    "@earendil-works/pi-coding-agent": "1.8.0",
+    "@types/node": "22.20.7",
+    "typescript": "6.0.3"
+  }
+}
